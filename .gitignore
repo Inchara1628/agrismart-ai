@@ -1,0 +1,28 @@
+# Python virtual environment
+venv/
+backend/venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ML / large files
+*.h5
+*.pt
+*.ckpt
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Environment files
+.env
+
+# OS
+Thumbs.db
+.DS_Store
+``
