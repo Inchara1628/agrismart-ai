@@ -15,4 +15,4 @@ Python, Pandas, NumPy, Scikit-learn, HTML, CSS, JavaScript
 1. User enters soil and environmental data
 2. Backend processes data using trained ML model
 3. System predicts suitable crop
-4. Result displayed on web interface
+4. Result displayed on web interface 
